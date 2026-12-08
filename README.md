@@ -109,8 +109,6 @@ Le truc que je retiens surtout de ce projet : **le calcul en lui-même est rarem
 
 ## Ce sur quoi j'ai galéré
 
-<!-- Section à compléter avec mes propres mots -->
-
 - Des colonnes de chiffres lues comme du texte, qui faisaient planter les calculs.
 - Les codes INSEE : en les transformant en nombre, le zéro de devant disparaissait, et je me suis retrouvé avec des communes de l'Ariège au lieu de l'Essonne. J'ai mis un moment à comprendre pourquoi.
 - La mise en forme des graphiques dans Power BI, pas toujours intuitive.
